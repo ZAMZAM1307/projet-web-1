@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PORTFOLIO</title>
+</head>
+
+<body>
+  <header>
+    <h1>PORTFOLIO</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>CONTACT</h2>
+      <p>Pour me contacter, veuillez remplir le formulaire ci-dessous :</p>
+      <form action="#" method="post">
+        <label for="name">Nom :</label>
+        <input type="text" id="name" name="Nom" required>
+
+        <label for="prenom">Prénom :</label>
+        <input type="text" id="prenom" name="Prénom" required>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="sujet">Sujet :</label>
+        <select id="sujet" name="sujet" required>
+          <option value="" selected disabled>Sélectionnez un sujet</option>
+          <option value="question">question</option>
+          <option value="projet">projet</option>
+          <option value="collaboration">collaboration</option>
+        </select>
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <input type="checkbox" id="conditions" name="conditions" required>
+        <label for="conditions">J'accepte d'être recontacté</label>
+
+        <label for="debutant">Débutant</label>
+        <input type="radio" id="debutant" name="niveau" value="debutant" required>
+        <label for="intermediaire">Intermédiaire</label>
+        <input type="radio" id="intermediaire" name="niveau" value="intermediaire" required>
+        <label for="avance">Avancé</label>
+        <input type="radio" id="avance" name="niveau" value="avance" required>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>© annee 2026 Mon Portfolio</p>
+  </footer>
+</body>
+
+</html>
